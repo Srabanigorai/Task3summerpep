@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Display Employees</title>
+
+<link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<h2>Employee Details</h2>
+
+<table border="1">
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Age</th>
+
+<th>Designation</th>
+
+<th>Salary</th>
+
+</tr>
+
+<tr th:each="emp : ${employees}">
+
+<td th:text="${emp.id}"></td>
+
+<td th:text="${emp.name}"></td>
+
+<td th:text="${emp.age}"></td>
+
+<td th:text="${emp.designation}"></td>
+
+<td th:text="${emp.salary}"></td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>

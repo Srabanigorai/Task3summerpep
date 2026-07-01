@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Raise Salary</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<h2>Raise Salary</h2>
+
+<form action="/raiseSalary" method="post">
+
+<label>Employee Name</label>
+<br>
+<input type="text" name="name" required>
+
+<br><br>
+
+<label>Percentage (1-10)</label>
+<br>
+<input type="number"
+       name="percentage"
+       min="1"
+       max="10"
+       required>
+
+<br><br>
+
+<input type="submit" value="Update Salary">
+
+</form>
+
+</body>
+</html>
